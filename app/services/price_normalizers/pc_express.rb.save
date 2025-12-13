@@ -1,0 +1,24 @@
+module PriceNormalizers
+  class PcExpress
+    def self.normalize(raw)
+      name = raw.upcase.strip
+
+      # remove OEM
+      name = name.gsub("OEM", "").strip
+
+      # Intel CPUs (basic)
+      if name.match?(/^\d{5}$/)
+        return "INTEL CORE I#{name}"
+      end
+
+      # AMD Ryzen APUs
+      if name.match?(/^\d{4,5}G$/)
+        return "AMD RYZEN #{name}"
+      end
+
+      name
+    end
+  end
+end
+
+

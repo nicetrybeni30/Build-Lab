@@ -1,0 +1,21 @@
+<% if @part.best_price %>
+  <div class="mt-6 border rounded-xl p-4 bg-green-50">
+    <p class="text-lg font-semibold">
+      Best Price: ₱<%= @part.best_price.price_cents / 100.0 %>
+    </p>
+
+    <p class="text-sm text-zinc-600">
+      Source: <%= @part.best_price.price_source.name %>
+    </p>
+
+    <a
+      href="<%= @part.best_price.product_url %>"
+      target="_blank"
+      class="inline-block mt-2 text-indigo-600 underline"
+    >
+      View on store
+    </a>
+  </div>
+<% else %>
+  <p class="mt-6 text-zinc-500">No prices available yet.</p>
+<% end %>

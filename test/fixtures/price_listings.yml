@@ -1,0 +1,19 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  part: one
+  price_source: one
+  price_cents: 1
+  currency: MyString
+  in_stock: false
+  product_url: MyString
+  fetched_at: 2025-12-13 04:39:21
+
+two:
+  part: two
+  price_source: two
+  price_cents: 1
+  currency: MyString
+  in_stock: false
+  product_url: MyString
+  fetched_at: 2025-12-13 04:39:21
