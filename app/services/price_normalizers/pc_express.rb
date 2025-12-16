@@ -13,6 +13,7 @@ module PriceNormalizers
         return "INTEL CORE I#{name}"
       end
 
+      # will work on this next week
       # AMD Ryzen APUs (e.g. 5600G)
       if name.match?(/^\d{4,5}G$/)
         return "AMD RYZEN #{name}"
